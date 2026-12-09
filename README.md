@@ -24,4 +24,3 @@ pip install pandas numpy matplotlib scipy scikit-learn statsmodels openpyxl jupy
 jupyter notebook RQ_Segment1_Analysis.ipynb
 ```
 
-Keep the dataset in the same folder as the notebook.
