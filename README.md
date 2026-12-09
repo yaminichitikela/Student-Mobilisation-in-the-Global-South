@@ -1,6 +1,5 @@
 # Student Mobilisation in the Global South
-
-Protiva Das, Yamini Chitikela
+Yamini Chitikela, Protiva Das
 
 This project studies how technology shaped student protests in the Global South before, during and after the protest.
 
