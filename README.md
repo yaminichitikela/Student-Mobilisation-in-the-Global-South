@@ -219,20 +219,6 @@ The number of topics and topic stability are covered by the topic model comparis
 
 ![NMF ablation](figures/fig12_nmf_ablation.png)
 
-## Limitations
-
-- **Synthetic data.** The effects in Part 1 were built into the generator, so finding them only shows the pipeline recovers them. The open text was generated mostly independently of the closed answers, and from a small set of sentence templates. This is why topic coherence is high and classification on T1 to T3 is near chance.
-- **Keyword coding is not thematic analysis.** The regex codebooks miss paraphrases and negations ("we did not reject..."). On real data they need checking against hand coding by two coders.
-- **Cross-sectional, self-reported data.** The regressions show associations, not causes. Answers rely on memory, sometimes years later.
-- **Sampling.** Real respondents will likely be recruited by snowball sampling. The most at-risk protesters are the least likely to respond, which would make RQ3 look safer than it is.
-- **Single-item measures.** Caution (Q28) is one Likert item.
-
-## Next steps
-
-1. Ethics approval (IRB) before any data collection. Respondents are former protesters and the survey asks about surveillance, so answers must be anonymous: no timestamps or IP addresses, and identifying details removed from open text. Real data must not be committed to this repository.
-2. Pilot the survey with 10 to 15 people, then collect at least 250 to 300 responses, following the power analysis.
-3. Add semi-structured interviews for RQ1 and RQ2, which ask "how" and "why".
-4. Validate the keyword codebooks against hand coding (Cohen's kappa) and re-run Part 2 on the real text.
 
 ## Survey questions
 
