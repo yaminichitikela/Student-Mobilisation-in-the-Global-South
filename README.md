@@ -18,7 +18,7 @@ This project studies how technology shaped student protests in the Global South 
 - [Limitations](#limitations)
 - [Next steps](#next-steps)
 - [Survey questions](#survey-questions)
-
+- Google Drive for presentation: https://drive.google.com/drive/u/1/folders/1rgYIhiQ676tfFamPsdx_G_yLakFQ4BiC 
 ## Research questions
 
 1. During the protest, how did students rebuild coordination through campus and offline infrastructures?
